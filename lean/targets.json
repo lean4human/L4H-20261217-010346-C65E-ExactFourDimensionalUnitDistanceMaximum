@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010346-C65E-ExactFourDimensionalUnitDistanceMaximum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "f84f0021fab47c4603ac0ffcd6b26c0c8d0d6c6640e154e42a65324037197467",
+      "source": {
+        "revision": "742b520353c2b53ea78ebbeaf9c5d7327d869d28",
+        "path": "README.md",
+        "sha256": "cca380a074c0d8e80f54fb2c524f87075d72bd22f7359346bc782c4d7f7134e7",
+        "authors": [
+          "Peter Brass",
+          "Paul van Wamelen"
+        ],
+        "locator": "Section 1.1, printed p. 2, the formula for the unrestricted four-dimensional maximum attributed to Brass and Van Wamelen",
+        "prior_credit": "Swanepoel attributes the exact formula to Brass and a number-theoretic result of Van Wamelen."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $n\\ge5$, $$ f_4(n)=\\begin{cases}\\lfloor n^2/4\\rfloor+n & \\text{if }8\\mid n\\text{ or }10\\mid n,\\\\ \\lfloor n^2/4\\rfloor+n-1 & \\text{otherwise.}\\end{cases}$$",
+          "title": "Exact maximum number of unit distances in four dimensions",
+          "value": "The formula distinguishes the two divisibility cases and covers every size from five onward."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge5$，都有 $$ f_4(n)=\\begin{cases}\\lfloor n^2/4\\rfloor+n & \\text{若 }8\\mid n\\text{ 或 }10\\mid n,\\\\ \\lfloor n^2/4\\rfloor+n-1 & \\text{其他情形。}\\end{cases}$$",
+          "title": "四维空间中单位距离数的精确最大值",
+          "value": "公式明确区分两个整除情形，覆盖从五个点起的所有点数。"
+        }
+      }
+    }
+  }
 }
